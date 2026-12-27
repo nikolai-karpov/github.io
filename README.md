@@ -180,6 +180,8 @@ HTML-страницы кейсов лежат в [`site-pages/`](site-pages/) (�
 - [`holding-audit.html`](site-pages/holding-audit.html) — Аудит холдинга
 - [`pir-s.html`](site-pages/pir-s.html) — ПИР-Система
 - [`pseudonymizer.html`](site-pages/pseudonymizer.html) — Pseudonymizer MVP
+- [`software-factory.html`](site-pages/software-factory.html) — Фабрика ПО: платформа TranscriptGuard Light, собранная командой ИИ-агентов
+- [`transcriptguard.html`](site-pages/transcriptguard.html) — TranscriptGuard Light (TGL): продукт и его возможности
 - [`rd-prompt-engineering.html`](site-pages/rd-prompt-engineering.html) — Промпт-инжиниринг для R&D
 - [`hr-n8n-agent.html`](site-pages/hr-n8n-agent.html) — HR-агент на n8n
 - [`prompt_generator.html`](site-pages/prompt_generator.html) — Генератор стратегий продаж
