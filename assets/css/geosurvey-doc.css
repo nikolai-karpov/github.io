@@ -454,6 +454,34 @@
   list-style: none;
 }
 
+/* ---------- Screenshots (GeoSurvey-AI article) ---------- */
+.doc-content figure.doc-figure {
+  margin: 1.75em 0;
+}
+
+.doc-content figure.doc-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-alt);
+}
+
+.doc-content figure.doc-figure figcaption {
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.doc-content figure.doc-figure figcaption b {
+  color: var(--text);
+  font-weight: 600;
+}
+
 .checklist li {
   position: relative;
   padding-left: 26px;
