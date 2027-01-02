@@ -55,8 +55,14 @@ def export(previews=False):
     blocked=[]
     with sync_playwright() as p:
         executable=Path(p.chromium.executable_path)
-        if not executable.is_file(): raise SystemExit('Installed Chromium binary is missing; automatic installation is disabled')
-        browser=p.chromium.launch(headless=True)
+        if executable.is_file():
+            browser=p.chromium.launch(headless=True)
+        else:
+            # macOS 13 has no bundled build for newer Playwright; use system Chrome.
+            try:
+                browser=p.chromium.launch(headless=True, channel="chrome")
+            except Exception as exc:
+                raise SystemExit(f'Installed Chromium binary is missing and Chrome launch failed: {exc}')
         try:
             context=browser.new_context(viewport={'width':5120,'height':2880})
             def route_request(route):

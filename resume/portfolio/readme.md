@@ -21,7 +21,7 @@ python3 -B scripts/export_portfolio_pdf.py --previews
 python3 -B scripts/verify_portfolio_pdf.py
 ```
 
-Используйте Python 3.14 с Playwright для экспорта PDF.
+Экспорт PDF требует Python-модуль `playwright` (в проекте установлен 1.66.1; на macOS 13 используется системный Google Chrome через `channel="chrome"` — скрипт экспорта уже содержит этот фолбэк).
 
 ## Правила раскрытия
 

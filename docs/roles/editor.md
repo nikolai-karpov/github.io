@@ -34,3 +34,10 @@
 ## Критерий готовности
 
 Читатель понимает проблему, решения автора, основания выводов и ограничения результата. Заголовок соответствует содержанию. Факты имеют источники или явно требуют уточнения. Согласованные автором формулировки сохранены, а итоговая рецензия отделена от предложений переписать текст.
+
+## PDF и сборка (когда нужен экспорт документа)
+
+- Для резюме: `npm run resume:pdf` → `resume/Nikolai_Karpov_Resume.pdf`; затем копия в `~/Yandex.Disk.localized/Трудоустройство/Резюме/IT/Руководитель_направления_AI-решений.pdf` и `npm run bundle:sync`.
+- Для портфолио: `python3 -B scripts/build_portfolio_5k.py`, затем `python3 -B scripts/export_portfolio_pdf.py --previews` и `python3 -B scripts/verify_portfolio_pdf.py` в `resume/portfolio/`.
+- Требуется Python-модуль `playwright` (в проекте установлен `playwright==1.66.1` через `pip --break-system-packages`; на macOS 13 совместимый браузер Playwright не ставится — используется системный Google Chrome через `channel="chrome"`). Скрипт экспорта уже содержит этот фолбэк.
+- Не редактировать `dist/` и итоговый PDF вручную: это сборка. Если PDF устарел, собирать скриптами и проверять `verify_portfolio_pdf.py`.
