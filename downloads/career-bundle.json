@@ -1,18 +1,18 @@
 {
   "version": 1,
   "archive": "nikolai-karpov-resume-portfolio.zip",
-  "bytes": 13316361,
-  "sha256": "6a7d8cffa3d9abdc1f7850f7e8fe012ca3f9eba965c9a38296814afe8cf9304f",
+  "bytes": 13512091,
+  "sha256": "540a68f4c5947a396fb5cd79b4d2458a1887078db7538e2fbadd7276be82eb19",
   "files": [
     {
       "name": "Nikolai_Karpov_Resume.pdf",
-      "bytes": 485333,
-      "sha256": "f48b3f02783f93a5d15f7d10bcc2b8e0ff61e82dc6c2efea52d1bc082f10ece1"
+      "bytes": 492519,
+      "sha256": "67f1aee02e76537a376e1c70a9a8a8c9e7a99e5fb93663199a76464135c9ef8a"
     },
     {
       "name": "Nikolai_Karpov_Portfolio.pdf",
-      "bytes": 13692748,
-      "sha256": "88bcabd29385b7feea37ea13ba300de4382377738fec5a051242d2fe12fad1f3"
+      "bytes": 13922086,
+      "sha256": "ecbebbefc83676f127a288e5d28edbc00ee00c41f3fd651cfe0c8fb86fdae097"
     }
   ]
 }

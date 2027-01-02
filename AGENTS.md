@@ -11,7 +11,7 @@ This repository is `my-website`: a static portfolio and lead-generation site for
 For career, HR-screening, portfolio-positioning, resume, or personal-experience tasks, read first:
 
 - `docs/career-profile.md`
-- `docs/resume.md`
+- `resume/Nikolai_Karpov_Resume.md`
 - `docs/for-website-cases.md`
 
 Treat `docs/career-profile.md` as the project-local source of truth for the user's positioning, verified experience anchors, and portfolio-enrichment backlog. Do not present candidate/unverified cases from that file as confirmed facts without user confirmation or repo evidence.
