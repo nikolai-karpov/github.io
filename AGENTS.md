@@ -10,7 +10,9 @@ This repository is `my-website`: a static portfolio and lead-generation site for
 
 For career, HR-screening, portfolio-positioning, resume, or personal-experience tasks, read first:
 
-- `docs/career-profile.md`
+- `docs/career-profile.md` — source of truth for positioning and disclosure rules
+- `resume/` — working folder for resume and portfolio (sources and PDF)
+- `downloads/` — download copy (kept up to date via `npm run bundle:sync`)
 - `resume/Nikolai_Karpov_Resume.md`
 - `docs/for-website-cases.md`
 

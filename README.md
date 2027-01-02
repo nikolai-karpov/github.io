@@ -71,6 +71,8 @@ my-website/
 │   ├── GIT_CREDENTIAL_MANAGER.md # Менеджер учетных данных Git
 │   ├── QUICK_START.md     # Быстрый старт
 │   └── for-website-cases.md # Кейсы для сайта
+├── resume/                 # Рабочая папка для резюме и портфолио (источники и PDF)
+├── downloads/              # Копия для скачивания (поддерживается в актуальном состоянии через bundle:sync)
 ├── scripts/                # Скрипты и утилиты
 │   ├── purge.js           # Скрипт очистки CSS
 │   ├── test_fetch.js      # Тестирование fetch
@@ -144,7 +146,9 @@ npm run build
 - [`README.md`](docs/README.md) — полная документация проекта
 - [`AGENTS.md`](docs/AGENTS.md) — документация по агентам
 - [`career-profile.md`](docs/career-profile.md) — карьерное позиционирование, проверенные опорные кейсы и backlog усиления портфолио
-- [`resume-portfolio-bundle.md`](resume/resume-portfolio-bundle.md) — скачиваемый комплект резюме и портфолио; после обновления PDF выполнить `npm run bundle:sync`, затем `npm run bundle:check` и `npm run bundle:verify`
+- [`resume/`](resume/) — рабочая папка для резюме и портфолио (источники и PDF)
+- [`downloads/`](downloads/) — копия для скачивания (поддерживается в актуальном состоянии через `npm run bundle:sync`)
+- [`resume/resume-portfolio-bundle.md`](resume/resume-portfolio-bundle.md) — скачиваемый комплект резюме и портфолио; после обновления PDF выполнить `npm run bundle:sync`, затем `npm run bundle:check` и `npm run bundle:verify`
 - [`CURSOR_COMMANDS.md`](docs/CURSOR_COMMANDS.md) — команды Cursor
 - [`CURSOR_SETUP.md`](docs/CURSOR_SETUP.md) — настройка Cursor
 - [`GIT_CREDENTIAL_MANAGER.md`](docs/GIT_CREDENTIAL_MANAGER.md) — менеджер учетных данных Git
