@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "baseline": "archive/2026-11-06_before-reorganization/portfolio-5k.html",
+  "baseline_html_sha256": "af8b375b04ddab938f74feb502b60869dcc8403a29d32a1ccf492e301a8d97fc",
+  "images": {
+    "portrait": {
+      "path": "assets/images/portrait.webp",
+      "mime": "image/webp",
+      "sha256": "49cddc3a9e80201761d0402f5db436956bf51693cf3e57755aa3d96f906fa148",
+      "origin": "Слайды PNG/IT.png — ранее извлечённый фотопортрет владельца",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "navigator": {
+      "path": "assets/images/navigator.webp",
+      "mime": "image/webp",
+      "sha256": "0fa6ee291e15b128cd6e928d59ad767dc9242a2bc2954d4f1ba66634b63bae9e",
+      "origin": "my-website/assets/images/habr-navigator-tasks.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "roles_proof": {
+      "path": "assets/evidence/roles_proof.webp",
+      "mime": "image/webp",
+      "sha256": "c33e9b8f58679714395aa11b3336d54bd4f6b9344ed92afd0bcd01f6e3cebd0d",
+      "origin": "roles-proof.png; проверенные строки roles/systems-analyst.md",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "memory_proof": {
+      "path": "assets/evidence/memory_proof.webp",
+      "mime": "image/webp",
+      "sha256": "6b59f029a3d8bb4e5bb15c2837f939d0835e97a131ec03e142b36119d4129fc7",
+      "origin": "memory-proof.png; проверенные строки economical-navigation/SKILL.md",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "owner": {
+      "path": "assets/evidence/owner.webp",
+      "mime": "image/webp",
+      "sha256": "56e33fc8cb9c1fbcf96c4297c7afff6c9690a6e311ef1cbabd4e2ccc4dd6bc36",
+      "origin": "my-website/assets/images/habr-owner-guide.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "evidence": {
+      "path": "assets/evidence/evidence.webp",
+      "mime": "image/webp",
+      "sha256": "82a13db84f0713dedd33df185d30135b7fd83427c48bc9e857f4c24a084df5c3",
+      "origin": "my-website/assets/images/habr-owner-evidence.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "wiki_proof": {
+      "path": "assets/evidence/wiki_proof.webp",
+      "mime": "image/webp",
+      "sha256": "bad600e9856d854ecc7bfc1b8718da27aa45f061559e4e3b5376fc79b35683e9",
+      "origin": "wiki-proof.png; my-website/site-pages/vector-store-engineering-memory.html",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "webinar": {
+      "path": "assets/images/webinar.webp",
+      "mime": "image/webp",
+      "sha256": "58a879ea15903f7de3e1de7beac7fa42027431cc77f4ed84187cbc2ed03c4c1b",
+      "origin": "webinar-learning-5k.png; my-website/webinars/webinar-01.html, слайд 7",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "selfcoder_proof": {
+      "path": "assets/evidence/selfcoder_proof.webp",
+      "mime": "image/webp",
+      "sha256": "92fefe8fa021866046010edd8f3247c0af7ad0b6d6fb344f3c74b8e0f6771add",
+      "origin": "selfcoder-proof.png; проверенные строки proposal-v1-ai-software-factory.md",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "billing": {
+      "path": "assets/images/billing.webp",
+      "mime": "image/webp",
+      "sha256": "dad9515e65f55883f157e8bb798e3b5b19fa58339a4867a7da38d851dba2bdf9",
+      "origin": "my-website/assets/images/cases/team-ai-enablement/billing-anonymized.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "audit_proof": {
+      "path": "assets/evidence/audit_proof.webp",
+      "mime": "image/webp",
+      "sha256": "7730392d93f2b9531e671b3dd36e5f05e95a00bc89c13ebdff8729be0c8c00f8",
+      "origin": "audit-proof.png; проверенные строки token_audit/docs/architecture.md",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "audit_findings": {
+      "path": "assets/evidence/audit_findings.webp",
+      "mime": "image/webp",
+      "sha256": "19952c29531c1014c8d88a964ff2d6d82603c017dee711916bc5b263fbd91e4c",
+      "origin": "audit-findings-proof.png; проверенные строки итогов и рекомендаций token_audit",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "contracts": {
+      "path": "assets/images/contracts.webp",
+      "mime": "image/webp",
+      "sha256": "54156c22404b47ff43889530c122226779fe7dc44a80ef425230bba6b533ef57",
+      "origin": "pir-s.ru/output/promos/2026-10-09/pir-s-30s/assets/ui-contracts.png; имя профиля ранее явно скрыто",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "copilot": {
+      "path": "assets/images/copilot.webp",
+      "mime": "image/webp",
+      "sha256": "dd0d142f59621aecf5432ddd1ebea856265a4fd32e4343baff3de63ec1801b43",
+      "origin": "my-website/assets/images/ai_copilot_gip.png; mock-данные",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "workflow": {
+      "path": "assets/images/workflow.webp",
+      "mime": "image/webp",
+      "sha256": "d733d481679dcaa2cf366bbe30e9659f3fb45ef71aa9a3d56e9530100d77206e",
+      "origin": "my-website/assets/images/n8n-whisper-production.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "matrix": {
+      "path": "assets/images/matrix.webp",
+      "mime": "image/webp",
+      "sha256": "5342e71857d6894965aa555bc1062d8a3936151cfaf958e5caf424710309d2ee",
+      "origin": "matrix-wide-5k.png; project-matrix/site, read-only, 61 карточка",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "signals": {
+      "path": "assets/images/signals.webp",
+      "mime": "image/webp",
+      "sha256": "f3fd5758bff391e275c641a5d1771b05084fb1fb556bfc42bcb758c6f5f069c9",
+      "origin": "my-website/assets/images/cases/devledger/signals.png; синтетические данные",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "privacy": {
+      "path": "assets/images/privacy.webp",
+      "mime": "image/webp",
+      "sha256": "bb215033046eb1ebfc2056667f121687fbd25a5ffd468543fcbb4e7e81cb910b",
+      "origin": "my-website/assets/images/pseudonymizer-ui.png",
+      "provenance": "Exact image payload extracted from archived approved HTML; no resampling or redaction changes",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    },
+    "demo_user_cabinet": {
+      "path": "assets/images/demo-user-cabinet.png",
+      "mime": "image/png",
+      "sha256": "19407bca56236625ea7b6efa94edcf8019aa5435b4cb04a46201e96c3c03ff2b",
+      "origin": "my-website/site-pages/transcriptguard.html (software-factory-desktop.png)",
+      "provenance": "Exact image payload copied from the public TranscriptGuard page; user cabinet on the demo stand; three work contours, last tasks and tariff accounting",
+      "license": "Материалы владельца; отдельная открытая лицензия не установлена; распространяется только готовый комплект по разрешению владельца"
+    }
+  },
+  "font": {
+    "path": "assets/fonts/GolosText.ttf",
+    "mime": "font/ttf",
+    "sha256": "17bb58fb69aec2dfb047a2ebf52534023e9b688c97a6b7ac795b0a72912c2063",
+    "license_path": "assets/fonts/GolosText-OFL.txt",
+    "origin": "pir-s.ru/output/promos/2026-10-09/pir-s-30s/assets/GolosText.ttf",
+    "license": "SIL Open Font License 1.1"
+  }
+}

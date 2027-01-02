@@ -1,0 +1,354 @@
+{
+  "created_at": "2027-01-02T14:40:31.234739+00:00",
+  "html": "dist/portfolio.html",
+  "html_sha256": "2d3ebcc1dda9bf82c38f28aaebd21313182af8078bbc0ba5f0b5c78129b0a47c",
+  "pdf": "dist/Николай_Карпов_AI_портфолио.pdf",
+  "pdf_sha256": "582c9f17ed2ce00fcc5a2e8b8df6afe1d0f167cdc9486bb283156cb0e56c6a16",
+  "media": "print",
+  "fonts_ready": true,
+  "images_decoded": true,
+  "blocked_external_requests": [],
+  "playwright": "1.61.0",
+  "chromium": "149.0.7827.55",
+  "screen": {
+    "width": 5120,
+    "overflow": false,
+    "slides": [
+      {
+        "id": "profile",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "canon",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "owner",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "memory",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "learning",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "development",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "selfcoder-demo",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "economics",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "pir",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "hr",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "audit",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "tools",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "background",
+        "overflow": false,
+        "overlap": []
+      }
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "width": 306,
+        "height": 360
+      },
+      {
+        "loaded": true,
+        "width": 1440,
+        "height": 1520
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1565
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1637
+      },
+      {
+        "loaded": true,
+        "width": 850,
+        "height": 1304
+      },
+      {
+        "loaded": true,
+        "width": 1120,
+        "height": 1141
+      },
+      {
+        "loaded": true,
+        "width": 2326,
+        "height": 292
+      },
+      {
+        "loaded": true,
+        "width": 2510,
+        "height": 1412
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1547
+      },
+      {
+        "loaded": true,
+        "width": 2598,
+        "height": 1396
+      },
+      {
+        "loaded": true,
+        "width": 1469,
+        "height": 1250
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1799
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1764
+      },
+      {
+        "loaded": true,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "loaded": true,
+        "width": 3196,
+        "height": 1576
+      },
+      {
+        "loaded": true,
+        "width": 3600,
+        "height": 2250
+      },
+      {
+        "loaded": true,
+        "width": 3840,
+        "height": 2224
+      },
+      {
+        "loaded": true,
+        "width": 1600,
+        "height": 1250
+      },
+      {
+        "loaded": true,
+        "width": 2880,
+        "height": 1800
+      }
+    ],
+    "contain": true,
+    "unresolved": false
+  },
+  "print": {
+    "width": 1920,
+    "overflow": false,
+    "slides": [
+      {
+        "id": "profile",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "canon",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "owner",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "memory",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "learning",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "development",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "selfcoder-demo",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "economics",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "pir",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "hr",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "audit",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "tools",
+        "overflow": false,
+        "overlap": []
+      },
+      {
+        "id": "background",
+        "overflow": false,
+        "overlap": []
+      }
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "width": 306,
+        "height": 360
+      },
+      {
+        "loaded": true,
+        "width": 1440,
+        "height": 1520
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1565
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1637
+      },
+      {
+        "loaded": true,
+        "width": 850,
+        "height": 1304
+      },
+      {
+        "loaded": true,
+        "width": 1120,
+        "height": 1141
+      },
+      {
+        "loaded": true,
+        "width": 2326,
+        "height": 292
+      },
+      {
+        "loaded": true,
+        "width": 2510,
+        "height": 1412
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1547
+      },
+      {
+        "loaded": true,
+        "width": 2598,
+        "height": 1396
+      },
+      {
+        "loaded": true,
+        "width": 1469,
+        "height": 1250
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1799
+      },
+      {
+        "loaded": true,
+        "width": 2400,
+        "height": 1764
+      },
+      {
+        "loaded": true,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "loaded": true,
+        "width": 3196,
+        "height": 1576
+      },
+      {
+        "loaded": true,
+        "width": 3600,
+        "height": 2250
+      },
+      {
+        "loaded": true,
+        "width": 3840,
+        "height": 2224
+      },
+      {
+        "loaded": true,
+        "width": 1600,
+        "height": 1250
+      },
+      {
+        "loaded": true,
+        "width": 2880,
+        "height": 1800
+      }
+    ],
+    "contain": true,
+    "unresolved": false
+  },
+  "pages": 13
+}

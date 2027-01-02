@@ -1,0 +1,17 @@
+{
+  "archive_files_verified": 32,
+  "html_byte_identical": true,
+  "editable_source_bytes_unchanged": true,
+  "pdf_text_byte_identical": true,
+  "pdf_is_fresh_export": true,
+  "evidence_html_byte_identical": true,
+  "range_check": "PASS: candidate rejected",
+  "disclosure_check": "PASS: candidate rejected",
+  "refresh_tests_did_not_change_approved_assets": true,
+  "ordinary_builds_with_external_project_reads_denied": "PASS",
+  "unused_source_cycle_not_copied": true,
+  "dist_files": [
+    "portfolio.html",
+    "Николай_Карпов_AI_портфолио.pdf"
+  ]
+}

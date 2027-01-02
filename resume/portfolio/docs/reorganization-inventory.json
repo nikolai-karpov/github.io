@@ -1,0 +1,199 @@
+{
+  "archive": "archive/2026-11-06_before-reorganization",
+  "original_root_entries": [
+    "screenshot-plan.md",
+    "audit-findings-proof.png",
+    "Николай_Карпов_AI_портфолио.pdf",
+    "roles-proof.html",
+    "verify_portfolio_pdf.py",
+    "portfolio-5k.template.html",
+    "Структура портфолио IT.docx",
+    "matrix-wide-5k.png",
+    "roles-proof.png",
+    "portfolio-5k-overrides.css",
+    "portfolio.md",
+    "audit-findings-proof.html",
+    "audit-proof.png",
+    "portfolio-5k.html",
+    "selfcoder-proof.html",
+    "Слайды PNG",
+    "memory-proof.png",
+    "audit-proof.html",
+    "portfolio-5k-slides.html",
+    "memory-proof.html",
+    "wiki-proof.png",
+    "build_portfolio_5k.py",
+    "build_evidence.py",
+    "Портфолио_Карпов Николай(IT).pptx",
+    "selfcoder-proof.png",
+    "webinar-learning-5k.png"
+  ],
+  "original_hashes": {
+    "screenshot-plan.md": "e86b7b4043aa5b3289073e325c0535285a39f8dadf8be202441aed72cd0be626",
+    "audit-findings-proof.png": "d1575c964bf8708dc651be2b4aa0b471e454aa8b8337f768437d3ee4384c2682",
+    "Николай_Карпов_AI_портфолио.pdf": "ecaba020e70325cfdb24ee25d972d54a325fd86674960c49c499a3edba77f090",
+    "roles-proof.html": "39f68e894dbe9ab12557fe8075dc4dc1aab9a83a6a21620f5c530dd30974bf1c",
+    "verify_portfolio_pdf.py": "482ec7234628f29ac23ea5a556f82e58d6de3e04b4421f81d95c11258dcde387",
+    "portfolio-5k.template.html": "89e2dc112ab12d344c4416f7ae74dd3ddeb837543065ae01f78cdfd896985607",
+    "Структура портфолио IT.docx": "ec200407618f9b188ac3e26fe3f250d513730ed551e0ed2bcd39fb831ee572ff",
+    "matrix-wide-5k.png": "cd1ecccfd0a965176698c0a14d89ce5423338e708b2316a09e5cb5b94501d097",
+    "roles-proof.png": "56d323278d345896a7617041a2269762ff515c950e35dca63130a07b05e56d5c",
+    "portfolio-5k-overrides.css": "69be898392e0e8410483845d8c4c3ccdcb2d39702c17a458e431472ed98b50ee",
+    "portfolio.md": "f8e4b2a81bb63047b6adb71861f08783e5a05c8f0ec0b412647402cfdd1ecc15",
+    "audit-findings-proof.html": "bc2169f3bc30abdba368db6d081b064a4d7cb7faf19cf7b273ca4e446455914c",
+    "audit-proof.png": "615165e96ef2652287e581a732204e1f39d16c50ca82f43d0dd00a18c1adebd9",
+    "portfolio-5k.html": "af8b375b04ddab938f74feb502b60869dcc8403a29d32a1ccf492e301a8d97fc",
+    "selfcoder-proof.html": "b3c190ccf7e5f0806a821aa263be02401377fe61be033cae5011d62f24025bec",
+    "Слайды PNG/IT.png": "c2cf25db2faa9e20b14e342910a0d49e5b932b10d76b3a9e9a0c48d286ca1e8f",
+    "Слайды PNG/Слайд 2_ Ключевые проекты и измеримые результаты.png": "91e68a51321c8944d40e3c1a97e5420bd3ebfe9efcdf705d32e40f24508aafe6",
+    "Слайды PNG/Слайд 3_ Опыт цифровизации.png": "71657a47534a3c1b31a22c1418651d56ff89605bc86ac63746a9dbfe80f0553c",
+    "Слайды PNG/Слайд 4_ Технологии и методы работы.png": "d7c8e0d37737cba2698a3d05daf2bf3ccc006717414db7e68885f6a26a61ac28",
+    "Слайды PNG/Слайд 5.1_ Рекомендации ч.1.png": "2f896eb97ade756ffdf5a5687eec4034bc4b78f86c884589e92beeddeafbc143",
+    "Слайды PNG/Слайд 5.2_ Рекомендации ч.2.png": "0cb0812e04f9df9a58c6bb64845846346fb86c4d8ce5de373a4bb38239a537fc",
+    "Слайды PNG/Слайд 6_ Моя ценность для вашей компании.png": "8b9bd57a13350d0fa39d38d1f0a58f84b7f1c4edf2965e3e33eb4b44a9cb01ac",
+    "memory-proof.png": "7dc0e795e93a51c27f979a099e763f6a5e6f0eb4c2bcb725bb1f8b7872d055e8",
+    "audit-proof.html": "e3fd7ef6c4ae14a08c8042f7a4291c2938c11c4a15cb78f102269b57997bc30f",
+    "portfolio-5k-slides.html": "2457ab48648d4352242bb8b711b56b6d0f35414fa947a8afb540abc924682ec4",
+    "memory-proof.html": "f049c14b165fea90e99a8c69a3bb00d175cdbd01afc3da6e1de8a5413118f258",
+    "wiki-proof.png": "b2ad813069a975d6240326b1162b60b17e0484b76405e761ce11a4f09c015786",
+    "build_portfolio_5k.py": "bedab77079b54fe2499c56626bb7d70b64787649ef5ebde9dfd0a2c9e20db589",
+    "build_evidence.py": "90262e0b008a8dd865ed096372baa66ff7852a88d3c4ca9236874b88ae43d962",
+    "Портфолио_Карпов Николай(IT).pptx": "a6b0cc9d10e224f51f5753b5b4f675109e08229be340b17fcdc9727e62160328",
+    "selfcoder-proof.png": "7fdc91c8baa024ffb233fd1522193095a8a3fa6b60b60c6e6f96bf3fd59be31e",
+    "webinar-learning-5k.png": "5ef4f04574a01d02eb704477edb70fcb7ae1519b6be7eb9daab14a1b45b2e194"
+  },
+  "moves": [
+    {
+      "from": "screenshot-plan.md",
+      "to": "docs/screenshot-plan.md",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "audit-findings-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/audit-findings-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "Николай_Карпов_AI_портфолио.pdf",
+      "to": "archive/2026-11-06_before-reorganization/Николай_Карпов_AI_портфолио.pdf",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "roles-proof.html",
+      "to": "build/evidence/roles-proof.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "verify_portfolio_pdf.py",
+      "to": "scripts/verify_portfolio_pdf.py",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "portfolio-5k.template.html",
+      "to": "src/portfolio-5k.template.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "Структура портфолио IT.docx",
+      "to": "archive/2026-11-06_before-reorganization/Структура портфолио IT.docx",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "matrix-wide-5k.png",
+      "to": "archive/2026-11-06_before-reorganization/matrix-wide-5k.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "roles-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/roles-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "portfolio-5k-overrides.css",
+      "to": "src/portfolio-5k-overrides.css",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "portfolio.md",
+      "to": "src/portfolio.md",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "audit-findings-proof.html",
+      "to": "build/evidence/audit-findings-proof.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "audit-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/audit-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "portfolio-5k.html",
+      "to": "archive/2026-11-06_before-reorganization/portfolio-5k.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "selfcoder-proof.html",
+      "to": "build/evidence/selfcoder-proof.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "Слайды PNG",
+      "to": "archive/2026-11-06_before-reorganization/Слайды PNG",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "memory-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/memory-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "audit-proof.html",
+      "to": "build/evidence/audit-proof.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "portfolio-5k-slides.html",
+      "to": "src/portfolio-5k-slides.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "memory-proof.html",
+      "to": "build/evidence/memory-proof.html",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "wiki-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/wiki-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "build_portfolio_5k.py",
+      "to": "scripts/build_portfolio_5k.py",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "build_evidence.py",
+      "to": "scripts/build_evidence.py",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "Портфолио_Карпов Николай(IT).pptx",
+      "to": "archive/2026-11-06_before-reorganization/Портфолио_Карпов Николай(IT).pptx",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "selfcoder-proof.png",
+      "to": "archive/2026-11-06_before-reorganization/selfcoder-proof.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    },
+    {
+      "from": "webinar-learning-5k.png",
+      "to": "archive/2026-11-06_before-reorganization/webinar-learning-5k.png",
+      "root_removal": "removed after archive verification and fresh build verification"
+    }
+  ],
+  "cleanup": "COMPLETE",
+  "baseline_pdf": "archive/2026-11-06_before-reorganization/Николай_Карпов_AI_портфолио.pdf"
+}

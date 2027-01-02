@@ -1,0 +1,46 @@
+{
+  "html": "dist/portfolio.html",
+  "sha256": "2d3ebcc1dda9bf82c38f28aaebd21313182af8078bbc0ba5f0b5c78129b0a47c",
+  "slides": [
+    "profile",
+    "canon",
+    "owner",
+    "memory",
+    "learning",
+    "development",
+    "selfcoder-demo",
+    "economics",
+    "pir",
+    "hr",
+    "audit",
+    "tools",
+    "background"
+  ],
+  "images": [
+    "portrait",
+    "navigator",
+    "roles_proof",
+    "memory_proof",
+    "owner",
+    "evidence",
+    "wiki_proof",
+    "webinar",
+    "selfcoder_proof",
+    "billing",
+    "audit_proof",
+    "audit_findings",
+    "contracts",
+    "copilot",
+    "workflow",
+    "matrix",
+    "signals",
+    "privacy",
+    "demo_user_cabinet"
+  ],
+  "sources": {
+    "src/portfolio-5k.template.html": "89e2dc112ab12d344c4416f7ae74dd3ddeb837543065ae01f78cdfd896985607",
+    "src/portfolio-5k-slides.html": "69c7184d50c2019913dcee49b3304dd6848e4ee4ff846212429c27cb87814248",
+    "src/portfolio-5k-overrides.css": "4b53561357f8c265e4d47f1bf21b2601239ac0af77e82f7afccd3a4b70d501ac",
+    "assets/resources.json": "fbb1e33b79ec609e96bf3f897df7ee5cb87beafc36fb5509dd0bad0c92e0d7ee"
+  }
+}
