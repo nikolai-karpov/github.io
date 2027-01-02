@@ -25,7 +25,7 @@
     },
     {
       "id": "SRC-OLD-RESUME",
-      "path": "docs/resume.md",
+      "path": "resume/resume-2026-10-25.md",
       "purpose": "deprecated",
       "evidence_type": "do_not_use",
       "limitation": "Explicitly obsolete; not evidence for new content."

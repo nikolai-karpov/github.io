@@ -19,9 +19,9 @@
 
 | Файл                                                                        | Назначение                                       |
 | --------------------------------------------------------------------------- | ------------------------------------------------ |
-| [`resume/Nikolai_Karpov_Resume.md`](../resume/Nikolai_Karpov_Resume.md)     | Содержание                                       |
-| [`resume/Nikolai_Karpov_Resume.html`](../resume/Nikolai_Karpov_Resume.html) | Вёрстка A4 → PDF                                 |
-| [`resume/VERSION.md`](../resume/VERSION.md)                                 | Внутренний журнал версии (**не** печатать в PDF) |
+| [`Nikolai_Karpov_Resume.md`](Nikolai_Karpov_Resume.md)     | Содержание                                       |
+| [`Nikolai_Karpov_Resume.html`](Nikolai_Karpov_Resume.html) | Вёрстка A4 → PDF                                 |
+| [`VERSION.md`](VERSION.md)                                 | Внутренний журнал версии (**не** печатать в PDF) |
 | `npm run resume:pdf`                                                        | Сборка PDF через Playwright                      |
 
 Собранный PDF копируется в папку IT на Яндекс.Диске под именем `Руководитель_направления_AI-решений.pdf`, затем `npm run bundle:sync`. Версию и changelog держать только в `resume/VERSION.md` и этой документации — без колонтитулов «версия/дата обновления» в самом PDF.
@@ -38,7 +38,7 @@ CAREER_BUNDLE_SOURCE_DIR="/путь/к/IT" npm run bundle:sync
 
 ## Обновление
 
-1. Обновить предназначенные для публикации исходные PDF. Владелец 06.11.2026 подтвердил, что актуальное резюме содержит только публикуемую информацию; разрешение на комплект отражено в `docs/career-profile.md`.
+1. Обновить предназначенные для публикации исходные PDF. Владелец 06.11.2026 подтвердил, что актуальное резюме содержит только публикуемую информацию; разрешение на комплект отражено в `../docs/career-profile.md`.
 2. В текущем проекте выполнить `npm run bundle:sync`.
 3. Выполнить `npm run bundle:check` и `npm run bundle:verify`.
 4. Проверить скачивание локально, имена и содержание обоих PDF в архиве.

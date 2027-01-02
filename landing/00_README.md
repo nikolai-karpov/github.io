@@ -37,7 +37,7 @@
 ## Источники исходных данных
 
 - `docs/career-profile.md` — карьерное позиционирование (verified source of truth)
-- `docs/resume.md` — резюме (опубликовано для HR)
+- `resume/Nikolai_Karpov_Resume.md` — актуальное резюме (опубликовано для HR)
 - `docs/for-website-cases.md` — кейсы с источниками и пометками о подтверждённости
 - `index.html`, `site-pages/*.html` — текущий сайт-визитка
 - `curs/` — методологический портфель AI-курса (дорожная карта LLM + технологическая карта)
